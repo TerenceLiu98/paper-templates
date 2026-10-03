@@ -1,0 +1,47 @@
+\documentclass{article}
+\PassOptionsToPackage{numbers}{natbib}
+\usepackage[preprint]{arxiv}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{hyperref}
+\usepackage{url}
+\usepackage{booktabs}
+\usepackage{amsfonts}
+\usepackage{nicefrac}
+\usepackage{microtype}
+\usepackage{xcolor}
+
+\title{A Short Example Paper}
+\author{First Author \\ Department of Computer Science \\ Example University \\ \texttt{author@example.edu}}
+
+\begin{document}
+\maketitle
+\begin{abstract}
+This minimal document demonstrates the arXiv template with sectioning, mathematics, a table, and references.
+\end{abstract}
+
+\section{Introduction}
+Replace this text with the content of your paper. Citations use the usual natbib commands, for example \citep{example}.
+\section{Method}
+An example equation is
+\begin{equation}
+f(x) = \frac{1}{1 + \exp(-x)}.
+\end{equation}
+\begin{table}[t]
+\centering
+\caption{Example results.}
+\begin{tabular}{lcc}
+\toprule
+Method & Accuracy & Runtime \\
+\midrule
+Baseline & 0.81 & 1.0s \\
+Ours & 0.87 & 1.2s \\
+\bottomrule
+\end{tabular}
+\end{table}
+\section{Conclusion}
+Compile locally with \texttt{latexmk -pdf arxiv.tex}.
+\begin{thebibliography}{1}
+\bibitem{example} A. Author. \newblock An example reference. \newblock \emph{Journal of Examples}, 1(1):1--2, 2026.
+\end{thebibliography}
+\end{document}
